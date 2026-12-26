@@ -1,0 +1,13 @@
+{
+  "name": "leave-time-lookup",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev", "test": "node --test" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "RAPIDAPI_KEY": { "description": "Your AeroDataBox key from RapidAPI (X-RapidAPI-Key)." },
+      "ACCESS_CODE": { "description": "A password you make up, at least 12 characters. You type it once in the app on each phone." }
+    }
+  }
+}

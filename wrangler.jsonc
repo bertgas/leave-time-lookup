@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "leave-time-lookup",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "vars": { "ALLOWED_ORIGIN": "https://bertgas.github.io", "MAX_LOOKUPS_31_DAYS": "95" },
+  "secrets": { "required": ["RAPIDAPI_KEY", "ACCESS_CODE"] },
+  "durable_objects": { "bindings": [{ "name": "LEDGER", "class_name": "Ledger" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Ledger"] }]
+}
